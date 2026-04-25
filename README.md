@@ -1,5 +1,5 @@
 <div align="center">
-      <img src="https://via.placeholder.com/150x150/0f172a/38bdf8?text=I" alt="Inestine OS Core Logo" width="100"/>
+      <img src=assets/logo.svg
       <h1>Inestine OS: Core</h1>
       <p><strong>The Agentic Workspace for Local Hybrid Intelligence.</strong></p>
       <p align="center">
